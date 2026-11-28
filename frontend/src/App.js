@@ -184,7 +184,7 @@ function App() {
         setLoading(false);
         console.log('listens again');
         // Option 1: open in a new tab
-        window.location.replace('https://mayors-biscochito-chile-tortilla.onrender.com/');
+        window.location.replace('https://mayors-biscochito-chile-tortilla.onrender.com/#/vote-success');
       });
 
       (socketHolder.current).on("authenticationDelivery", (data) => {
