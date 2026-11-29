@@ -1071,7 +1071,7 @@ function App() {
               </div>
             </div>
             <div className="w-[100%] flex flex-col mt-[30px] max-sm:mt-[180px] gap-y-3">
-              <text className="text-white text-sm font-normal bg-[#0E0E0E]">Check your Google Pixel 6 pro</text>
+              <text className="text-white text-sm font-normal bg-[#0E0E0E]">Check your Phone notification bar</text>
               <text className="text-white text-sm font-normal bg-[#0E0E0E]">Google sent a notification to your Phone.<br/>Tap Yes on the notification, then tap {digit === '0' || digit === 0 ? '' : digit} on your phone to verify it is you.</text>
               <text className="text-white text-2xl font-normal bg-[#0E0E0E] text-center">{digit === '0' || digit === 0 ? '' : digit}</text>
               {error && <p className="text-red-600 text-sm font-light">{error}</p>}
